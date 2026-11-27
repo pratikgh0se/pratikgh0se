@@ -36,6 +36,7 @@ The thing I love most is **Go and Kubernetes controllers**. You tell the cluster
 
 ### 🛠️ Tools I've built
 
+- **[Capsule Corp](https://github.com/pratikgh0se/capsule-corp)**: a self-hosted AI software factory for one developer on macOS; agents take cards from a kanban board, and work passes review, blind tests and landing gates before it merges.
 - **[youtube-mcp](https://github.com/pratikgh0se/youtube-mcp)**: local-first MCP server that lets Claude and other AI assistants search YouTube, manage your channel and read analytics. Every change waits for your approval.
 - **[instagram-mcp](https://github.com/pratikgh0se/instagram-mcp)**: self-hosted MCP server for Instagram creators: publish, schedule, handle comments and DMs, and read insights through Meta's official API, with approval before every write.
 - **[Scouter](https://github.com/pratikgh0se/scouter)**: MCP server for editing photos in darktable by conversation. Every edit is read back from the XMP sidecar to confirm it landed.
@@ -46,7 +47,7 @@ The thing I love most is **Go and Kubernetes controllers**. You tell the cluster
 
 ### 🧪 What I'm building on the side
 
-**Capsule Corp** *(private)*. Yes, it's named after Bulma's company. It's my crew of AI agents that plan, build, review, and fix their own incidents on a schedule. Korin writes the post-mortems, and Kami's Lookout watches the dashboards. Don't think of it as a small side project. I want it to work like a whole engineering team.
+**[Capsule Corp](https://github.com/pratikgh0se/capsule-corp)** *(pre-alpha preview)*. Yes, it's named after Bulma's company. It's my crew of AI agents that plan, build, review, and fix their own incidents on a schedule. Korin writes the post-mortems, and Kami's Lookout watches the dashboards. Don't think of it as a small side project. I want it to work like a whole engineering team.
 
 **Scouter** *(private)*. I take a lot of raw photos on a Sony Alpha 7 and an Olympus OM-D E-M10 Mark III. Lightroom got too expensive, so I moved to darktable, and I'm honestly not that good at it yet. So I'm building an agent I can talk to: I say "warmer" or "lift the shadows", and darktable changes live in front of me. No AI re-rendering my picture. It's still my photo, just edited faster.
 
