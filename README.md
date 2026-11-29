@@ -3,11 +3,13 @@
 ```console
 pratik@bangkok ~ % whoami
 infra guy · senior software engineer, infra operations @ agoda
+pratik@bangkok ~ % cat motto.txt
+I build things that are boring that people don't look at, and I make things more reliable.
 ```
 
-I love infrastructure. Honestly, infrastructure automation is the most fun part of my day. Give me a manual process that everyone is a little scared of, and I will want to turn it into something that runs by itself, with a dry run, a canary, and a way back.
+I love infrastructure. Give me a manual process that everyone is a little scared of, and I will want to turn it into something that runs by itself, with a dry run, a canary, and a way back.
 
-The thing I love most is **Go and Kubernetes controllers**. You tell the cluster what the world should look like, and the controller keeps pushing reality until it agrees. That idea never gets old for me.
+The thing I love most is **Go and Kubernetes controllers**. You tell the cluster what the world should look like, and the controller keeps pushing reality until it agrees. That idea never gets old for me. I have built a few, for Kubernetes infrastructure and SLO dashboards.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-222?style=flat-square&logo=gnubash&logoColor=white)](https://portfolio.pratikghose1999.workers.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/pratikghose)
@@ -18,53 +20,47 @@ The thing I love most is **Go and Kubernetes controllers**. You tell the cluster
 | | |
 |---|---|
 | **Based in** | Bangkok 🇹🇭 |
+| **Say it like** | PRUH-teek GHOSH |
 | **Day job** | Keeping Linux fleets, Kubernetes, and telemetry honest |
 | **Naming scheme** | Dragon Ball. Everything. You'll see. |
 | **Known weakness** | DNS. It is always DNS. |
 | **Fuel** | Chai ☕ |
+| **Desk** | Three screens |
+| **Off the clock** | Brazilian jiu-jitsu, CrossFit, cooking, travelling, photography |
+| **Social battery** | Limited. But "I just talk and talk and talk." |
 
 ### 🏆 A few things I'm proud of
 
-- **Ten thousand drifts to zero.** Production Kubernetes at Agoda had drifted away from what the repos said: more than **10,000** drifts and orphans. I built a drift platform and we got it to **zero in one month**.
-- **Patching in minutes, not hours.** I moved Linux patching from Rundeck to GitLab and AWX. Parallel patch windows went from **hours to 10–20 minutes**, with staged targeting and dry runs.
-- **Never blind again.** An OpenTelemetry rollout across **6,000 servers** once left operators blind for hours. So I added canaries, readiness gates, and rollback, and now a bad rollout stops small.
-- **20 TB → 2 TB.** At Highspot I ran Prometheus Operator in production, and recording rules and filtering brought daily metrics down from **20 TB to 2 TB**. Retiring redundant observability infra saved an estimated **$720K+ a year**.
-- **Flags for everyone.** Also at Highspot: I built the company-wide LaunchDarkly platform, so every team ships behind off-by-default feature flags.
-- **Logging on a diet.** At ThoughtSpot I cut logging cost by **38%**, mostly by catching logs that were overflowing and switching off telemetry nobody was reading.
+- **Ten thousand drifts to zero.** Production Kubernetes at Agoda had drifted away from what the repos said: more than **10,000** drifts and orphans. I built a drift platform and we got it to **zero within one month**.
+- **97 jobs → 1 pipeline.** Patching on Rundeck was "the same job repeated" **97** times. I replaced those jobs with one fail-closed Ansible/AWX pipeline, built for a fleet of **12,000–15,000 hosts**. It is live on about 200 Linux hosts. Windows is in pilot.
+- **Rollouts that stop small.** I rebuilt the OpenTelemetry collector rollout for **12,000–15,000 hosts**: staged canaries, pre/post-checks and QA-gated releases. Rollouts stopped breaking telemetry. "I, as usual, started with an RFC."
+- **20 TB → 2 TB.** At Highspot I led Prometheus Operator in production. Recording rules and filtering cut daily metrics from **20 TB to 2 TB**. "Dude, the data was so much." I also led the move from GCP-native tooling to New Relic and Prometheus, which cut observability spend from ~$80K to ~$20K a month (**~$720K a year**).
+- **Flags for everyone.** Also at Highspot: I built the sole company-wide LaunchDarkly platform, so every engineering team ships behind off-by-default feature flags.
+- **Bills on a diet.** At ThoughtSpot I cut logging cost by **38%**: I caught logs that were overflowing and switched off telemetry nobody was reading. Grafana Adaptive Metrics and unused-metric detection cut overall Grafana cost by **over 40%**.
 
-<sub>Before that: 300+ reusable APIs at Apisero, and Terraform libraries for Azure at EPAM.</sub>
+<sub>Before that: more than 300 reusable APIs at Apisero, and Terraform libraries for Azure at EPAM.</sub>
 
-### 🛠️ Tools I've built
+### 🛠️ Things I build
 
-- **[Capsule Corp](https://github.com/pratikgh0se/capsule-corp)**: a self-hosted AI software factory for one developer on macOS; agents take cards from a kanban board, and work passes review, blind tests and landing gates before it merges.
-- **[youtube-mcp](https://github.com/pratikgh0se/youtube-mcp)**: local-first MCP server that lets Claude and other AI assistants search YouTube, manage your channel and read analytics. Every change waits for your approval.
-- **[instagram-mcp](https://github.com/pratikgh0se/instagram-mcp)**: self-hosted MCP server for Instagram creators: publish, schedule, handle comments and DMs, and read insights through Meta's official API, with approval before every write.
-- **[Scouter](https://github.com/pratikgh0se/scouter)**: MCP server for editing photos in darktable by conversation. Every edit is read back from the XMP sidecar to confirm it landed.
-- **[Bento](https://github.com/pratikgh0se/machine-setup)**: Claude Code plugins for live panes, a status band, toasts and guard rails, plus a one-command macOS setup.
-- **[lossless-handoff](https://github.com/pratikgh0se/lossless-handoff)**: Claude Code hooks that keep long sessions lossless across auto-compaction: a handoff, a per-project decisions list, and recall of your exact earlier words. Based on the LCM paper.
-- **[claude-efficiency-hooks](https://github.com/pratikgh0se/claude-efficiency-hooks)**: Claude Code and Codex hooks that cut token waste and watch context size.
-- **[dojo](https://github.com/pratikgh0se/dojo)**: local-first Mac app for finishing a long study plan: DSA, system design, spaced repetition.
+All public. All MIT.
 
-### 🧪 What I'm building on the side
+- **[Capsule Corp](https://github.com/pratikgh0se/capsule-corp)** · `v0.2.0-alpha.1`, pre-release. Yes, it's named after Bulma's company. It is a software factory: AI agents write code in sealed, no-network containers, and no commit reaches main until independent reviewers and a clean-clone re-test pass. Blind tests are opt-in. Korin writes the post-mortems. It built a timer app that passed 1,301 tests, and my verdict was "extremely bad, and not at all what I expected." I want it to work like a whole engineering team.
+- **[lossless-handoff](https://github.com/pratikgh0se/lossless-handoff)** · `v0.23.0`. Claude Code hooks that keep long sessions lossless across auto-compaction: a handoff, a per-project decisions list, and recall of your exact earlier words. Based on the LCM paper.
+- **[youtube-mcp](https://github.com/pratikgh0se/youtube-mcp)** · `v0.3.3`. Local-first MCP server that lets AI assistants search YouTube, manage your channel and read analytics. Every change waits for your approval.
+- **[Dojo](https://github.com/pratikgh0se/dojo)** · `v2.2.1`. Local-first Mac app for a long study plan: a daily ticket, a sprint board, locally graded code and system-design practice.
+- **[instagram-mcp](https://github.com/pratikgh0se/instagram-mcp)** · `v1.0.0`. Self-hosted MCP server for Instagram creators: publish, schedule, handle comments and DMs, and read insights through Meta's official API, with approval before every write.
+- **[Scouter](https://github.com/pratikgh0se/scouter)** · `v0.3.0`. MCP server for editing photos in darktable by conversation. Lightroom got too expensive, so I moved to darktable, and I'm honestly not that good at it yet. So I say "warmer" or "lift the shadows", and every edit is read back from the XMP sidecar. It's still my photo, just edited faster. Extended from [w1ne/darktable-mcp](https://github.com/w1ne/darktable-mcp).
 
-**[Capsule Corp](https://github.com/pratikgh0se/capsule-corp)** *(pre-alpha preview)*. Yes, it's named after Bulma's company. It's my crew of AI agents that plan, build, review, and fix their own incidents on a schedule. Korin writes the post-mortems, and Kami's Lookout watches the dashboards. Don't think of it as a small side project. I want it to work like a whole engineering team.
-
-**Scouter** *(private)*. I take a lot of raw photos on a Sony Alpha 7 and an Olympus OM-D E-M10 Mark III. Lightroom got too expensive, so I moved to darktable, and I'm honestly not that good at it yet. So I'm building an agent I can talk to: I say "warmer" or "lift the shadows", and darktable changes live in front of me. No AI re-rendering my picture. It's still my photo, just edited faster.
-
-And some small tools I use every day:
+Small tools I use every day:
 
 | Project | What it does |
 |---|---|
-| [claude-efficiency-hooks](https://github.com/pratikgh0se/claude-efficiency-hooks) | Hooks that stop agents from burning tokens on wasteful patterns |
+| [Bento](https://github.com/pratikgh0se/machine-setup) | 6 Claude Code plugins (live panes, a status band, toasts, guard rails) and a one-command macOS setup |
+| [llm-map](https://github.com/pratikgh0se/llm-map) | Labels each item of a large list with a small model, in parallel batches, with exact per-item output |
+| [claude-efficiency-hooks](https://github.com/pratikgh0se/claude-efficiency-hooks) | Claude Code and Codex hooks that cut token waste and watch context size |
 | [auto-docs-skill](https://github.com/pratikgh0se/auto-docs-skill) | Keeps docs and changelogs current as I commit, so nobody has to remember |
 | [meta-prompt-skill](https://github.com/pratikgh0se/meta-prompt-skill) | Generates prompt templates using Anthropic's metaprompt technique |
 | [obsidian-second-brain](https://github.com/pratikgh0se/obsidian-second-brain) | My fork of a plain-markdown memory for coding agents. I got tired of re-explaining my projects every session |
-
-<sub>Also private: MCP servers so my agents can talk to YouTube and Instagram.</sub>
-
-### 🗺️ Where I'm headed
-
-From infra to AI research. I've planned it as a multi-year self-study that starts in October 2026. Infra taught me how systems break. Now I want to understand how models learn.
 
 ### 💬 Talk to me about
 
