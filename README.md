@@ -24,7 +24,7 @@ The thing I love most is **Go and Kubernetes controllers**. You tell the cluster
 | **Day job** | Keeping Linux fleets, Kubernetes, and telemetry honest |
 | **Naming scheme** | Dragon Ball. Everything. You'll see. |
 | **Known weakness** | DNS. It is always DNS. |
-| **Fuel** | Chai ☕ |
+| **Fuel** | Coffee, pre-workout and energy drinks ⚡ |
 | **Desk** | Three screens |
 | **Off the clock** | Brazilian jiu-jitsu, CrossFit, cooking, travelling, photography |
 | **Social battery** | Limited. But "I just talk and talk and talk." |
